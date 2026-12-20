@@ -31,14 +31,30 @@ Research → Analyze → Exploit → Understand → Secure
 ### 🛡️ Security Research
 ## Security Research
 
-Authorized vulnerability research on open-source projects — found and
-responsibly disclosed via GitHub's Private Vulnerability Reporting.
+Conducting authorized vulnerability research across real-world applications and open-source projects, focusing on identifying security weaknesses, analyzing attack surfaces, and responsible disclosure.
 
-**TandoorRecipes/recipes:**
-- [GHSA-p6v2-4p2w-464j](https://github.com/TandoorRecipes/recipes/security/advisories/GHSA-p6v2-4p2w-464j) — OAuth scope bypass, CVSS 4.3 — *fixed, CVE pending*
-- [GHSA-39h5-jv66-84p5](https://github.com/TandoorRecipes/recipes/security/advisories/GHSA-39h5-jv66-84p5) — OAuth scope bypass, CVSS 5.4 — *fixed, CVE pending*
-- [GHSA-mhp5-f6m6-66qx](https://github.com/TandoorRecipes/recipes/security/advisories/GHSA-mhp5-f6m6-66qx) — Cross-Space authorization bypass, CVSS 5.0 — *fixed, CVE pending*
+### Disclosed Vulnerabilities
 
+**TandoorRecipes/recipes**
+- `GHSA-p6v2-4p2w-464j` — OAuth Scope Bypass · CVSS 4.3
+- `GHSA-39h5-jv66-84p5` — OAuth Scope Bypass · CVSS 5.4
+- `GHSA-mhp5-f6m6-66qx` — Cross-Space Authorization Bypass · CVSS 5.0
+
+All three vulnerabilities were fixed. CVE assignment pending.
+
+**Coursera — Exam Answer Disclosure**
+- Identified an information disclosure issue exposing correct answers in final exams through client-side rendering behavior.
+- Potential impact: Assessment confidentiality and exam integrity.
+- HackerOne Recognition: Thanks · Informative
+
+**Discourse — Path Traversal**
+- Identified a path-boundary validation flaw in `StaticController#serve_asset`, involving an insufficient `start_with?` path check.
+- Under specific deployment conditions, the issue could allow access to files outside the intended asset directory.
+- HackerOne Recognition: Thanks · Informative
+
+### Research Areas
+
+Web Application Security · Vulnerability Research · Bug Bounty  · Binary Analysis · Buffer Overflow · OSINT · Digital Forensics · Network Security
 <p align="left">
   <img src="https://img.shields.io/badge/Web%20Security-111111?style=for-the-badge&logo=owasp&logoColor=c8ff00" alt="Web Security" />
   <img src="https://img.shields.io/badge/Vulnerability%20Research-111111?style=for-the-badge&logo=hackthebox&logoColor=c8ff00" alt="Vulnerability Research" />
@@ -93,7 +109,7 @@ responsibly disclosed via GitHub's Private Vulnerability Reporting.
 
 ### 🧪 Featured Security Projects
 
-#### 🜏 EREBUS — Intelligent Vulnerability Detection
+#### 🜏 BofVul — Intelligent Vulnerability Detection
 
 **GNN-based C/C++ vulnerability detection system focused on buffer-overflow discovery.**
 
