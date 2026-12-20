@@ -199,10 +199,9 @@ Focus areas:
 
 ### 💭 Dev Quote
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote" />
-</p>
-
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=4000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=FIND+THE+FLAW.;UNDERSTAND+THE+EXPLOIT.;MAKE+THE+SYSTEM+STRONGER." />
+</div>
 ---
 
 <p align="center">
