@@ -36,9 +36,10 @@ Conducting authorized vulnerability research across real-world applications and 
 ### Disclosed Vulnerabilities
 
 **TandoorRecipes/recipes**
-- `GHSA-p6v2-4p2w-464j` — OAuth Scope Bypass · CVSS 4.3
-- `GHSA-39h5-jv66-84p5` — OAuth Scope Bypass · CVSS 5.4
-- `GHSA-mhp5-f6m6-66qx` — Cross-Space Authorization Bypass · CVSS 5.0
+
+- [GHSA-p6v2-4p2w-464j](https://github.com/advisories/GHSA-p6v2-4p2w-464j) — OAuth Scope Bypass · CVSS 4.3
+- [GHSA-39h5-jv66-84p5](https://github.com/advisories/GHSA-39h5-jv66-84p5) — OAuth Scope Bypass · CVSS 5.4
+- [GHSA-mhp5-f6m6-66qx](https://github.com/advisories/GHSA-mhp5-f6m6-66qx) — Cross-Space Authorization Bypass · CVSS 5.0
 
 All three vulnerabilities were fixed. CVE assignment pending.
 
